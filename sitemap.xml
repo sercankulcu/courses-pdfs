@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://sercankulcu.github.io/courses-pdfs/Sercan_Kulcu_CV.pdf</loc></url>
   <url><loc>https://sercankulcu.github.io/courses-pdfs/advanced_algorithms/Advanced-Algorithms.pdf</loc></url>
   <url><loc>https://sercankulcu.github.io/courses-pdfs/advanced_algorithms/Ileri-Algoritmalar.pdf</loc></url>
   <url><loc>https://sercankulcu.github.io/courses-pdfs/advanced_algorithms/pdf/Bolum_01_Bol_ve_Fethet_Yaklasimi.pdf</loc></url>
@@ -401,5 +400,6 @@
   <url><loc>https://sercankulcu.github.io/courses-pdfs/os/pdf/Chapter_15_Linux.pdf</loc></url>
   <url><loc>https://sercankulcu.github.io/courses-pdfs/papers/2025-hazelnut-resnet50-vs-shufflenet.pdf</loc></url>
   <url><loc>https://sercankulcu.github.io/courses-pdfs/papers/2025-hazelnut-shufflenet-parameter-selection.pdf</loc></url>
+  <url><loc>https://sercankulcu.github.io/courses-pdfs/papers/Research-Review-2025-2026.pdf</loc></url>
   <url><loc>https://sercankulcu.github.io/courses-pdfs/presentations/766420.pdf</loc></url>
 </urlset>
